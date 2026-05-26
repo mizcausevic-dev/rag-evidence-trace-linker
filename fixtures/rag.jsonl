@@ -1,0 +1,2 @@
+{"traceId":"4bf92f3577b34da6a3ce929d0e0e4736","spanId":"00f067aa0ba902b7","query":"what is our refund window?","retrieved":[{"id":"doc-12","source":"policies/refunds.md","score":0.91},{"id":"doc-7","source":"policies/returns.md","score":0.64},{"id":"doc-3","source":"faq/billing.md","score":0.41}],"citations":["doc-12","doc-7"]}
+{"traceId":"aaaa2f3577b34da6a3ce929d0e0e4736","spanId":"11f067aa0ba902b7","query":"is there a student discount?","retrieved":[{"id":"doc-22","source":"pricing/tiers.md","score":0.78}],"citations":["doc-22","doc-99"]}
